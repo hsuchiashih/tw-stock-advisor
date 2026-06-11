@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/main.ts","./src/app.vue","./src/components/backtestpanel.vue","./src/components/candlechart.vue","./src/components/decisionlog.vue","./src/components/equitychart.vue","./src/components/portfoliotable.vue","./src/components/proposalcard.vue","./env.d.ts"],"version":"5.9.3"}

@@ -1,0 +1,59 @@
+:root {
+  /* 取自文章配色（Light Theme） */
+  --rose: #c9a89a;
+  --sage: #8fa89c;
+  --slate: #8fa0b5;
+  --sand: #c4b5a0;
+  --lavender: #a89bb0;
+
+  --bg: #f7f5f2;
+  --card: #ffffff;
+  --ink: #3a3632;
+  --muted: #8a847d;
+  --line: #e8e3dd;
+  /* 台股慣例：紅漲綠跌。買進/獲利/上漲用紅，賣出/虧損/下跌用綠 */
+  --up: #b56b6b;
+  --down: #5a8a72;
+  --ok: #5a8a72;
+  --err: #b56b6b;
+
+  font-family: -apple-system, "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1.1rem;
+  transition: filter 0.15s, opacity 0.15s;
+}
+button:hover:not(:disabled) { filter: brightness(0.96); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.25rem 1.4rem;
+  box-shadow: 0 1px 3px rgba(58, 54, 50, 0.04);
+}
+
+select, input {
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.7rem;
+}

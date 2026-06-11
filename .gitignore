@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets — 絕不提交
+.env
+
+# 本機資料庫與憑證
+*.db
+*.sqlite
+*.sqlite3
+*.pfx
+
+# 執行期 log
+*.log

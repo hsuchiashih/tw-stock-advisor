@@ -1,0 +1,24 @@
+[project]
+name = "tw-stock-advisor"
+version = "0.1.0"
+description = "台股 AI 決策輔助系統（Shioaji 行情 + Claude 決策，人工批准才下單）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.107.1",
+    "fastapi[standard]>=0.136.3",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "shioaji>=1.5.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+markers = [
+    "smoke: 需要真實金鑰或網路的煙霧測試（預設不在一般單元測試中跑）",
+]
